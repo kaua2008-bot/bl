@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>S.O.S El Niño</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- LOGO -->
+        <div class="logo">
+            <small>S.O.S</small>
+            <h1>El Niño</h1>
+            <span>〰</span>
+        </div>
+
+        <!-- PAINEL -->
+        <div class="painel">
+
+            <!-- ABAS -->
+            <div class="abas">
+
+                <div class="aba ativa" id="abaLogin"
+                     onclick="mostrarLogin()">
+                    Entrar
+                </div>
+
+                <div class="aba" id="abaCadastro"
+                     onclick="mostrarCadastro()">
+                    Cadastrar-se
+                </div>
+
+            </div>
+
+            <!-- LOGIN -->
+            <form id="formLogin">
+
+                <div class="campo">
+                    <span class="icone">✉</span>
+                    <input type="email" id="emailLogin"
+                           placeholder="E-mail" required>
+                </div>
+
+                <div class="campo">
+                    <span class="icone">♙</span>
+                    <input type="password" id="senhaLogin"
+                           placeholder="Senha" required>
+
+                    <span class="olho"
+                          onclick="mostrarSenha('senhaLogin', this)">
+                        ◉
+                    </span>
+                </div>
+
+                <div class="opcoes">
+                    <label>
+                        <input type="checkbox">
+                        Lembrar-me
+                    </label>
+
+                    <a onclick="recuperarSenha()">
+                        Esqueci minha senha
+                    </a>
+                </div>
+
+                <button class="btn" type="submit">
+                    Entrar
+                </button>
+
+                <div class="divisor">OU</div>
+
+                <button class="google" type="button"
+                        onclick="loginGoogle()">
+                    <strong>G</strong>
+                    Entrar com Google
+                </button>
+
+                <div class="rodape">
+                    Ainda não tem uma conta?
+                    <a onclick="mostrarCadastro()">
+                        Cadastre-se
+                    </a>
+                </div>
+
+            </form>
+
+            <!-- CADASTRO -->
+            <form id="formCadastro">
+
+                <div class="campo">
+                    <span class="icone">✉</span>
+                    <input type="email" id="emailCadastro"
+                           placeholder="E-mail" required>
+                </div>
+
+                <div class="campo">
+                    <span class="icone">♙</span>
+                    <input type="password" id="senhaCadastro"
+                           placeholder="Senha" required>
+
+                    <span class="olho"
+                          onclick="mostrarSenha('senhaCadastro', this)">
+                        ◉
+                    </span>
+                </div>
+
+                <div class="campo">
+                    <span class="icone">♙</span>
+                    <input type="password" id="confirmarSenha"
+                           placeholder="Confirmar senha" required>
+
+                    <span class="olho"
+                          onclick="mostrarSenha('confirmarSenha', this)">
+                        ◉
+                    </span>
+                </div>
+
+                <div class="campo">
+                    <span class="icone">●</span>
+                    <input type="text" id="nome"
+                           placeholder="Nome Completo" required>
+                </div>
+
+                <div class="campo">
+                    <span class="icone">☎</span>
+                    <input type="tel" id="telefone"
+                           placeholder="Telefone" required>
+                </div>
+
+                <button class="btn" type="submit">
+                    Cadastrar
+                </button>
+
+                <div class="divisor">OU</div>
+
+                <button class="google" type="button"
+                        onclick="loginGoogle()">
+                    <strong>G</strong>
+                </button>
+
+                <div class="rodape">
+                    Já tem uma conta?
+                    <a onclick="mostrarLogin()">
+                        Entrar
+                    </a>
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

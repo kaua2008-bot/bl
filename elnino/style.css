@@ -1,0 +1,323 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background:
+        linear-gradient(rgba(0,15,40,.35),
+        rgba(0,15,40,.25)),
+        linear-gradient(180deg,
+        #152c49 0%,
+        #29445d 35%,
+        #9ba9b0 58%,
+        #203d56 78%,
+        #071a2b 100%);
+
+    overflow-x: hidden;
+    position: relative;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 35%;
+
+    background: repeating-linear-gradient(
+        175deg,
+        transparent 0px,
+        rgba(255,255,255,.15) 3px,
+        transparent 7px,
+        rgba(0,0,0,.15) 12px
+    );
+
+    opacity: .7;
+    pointer-events: none;
+}
+
+.container {
+    width: 100%;
+    max-width: 380px;
+    min-height: 680px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+
+    padding: 25px 15px;
+    position: relative;
+    z-index: 1;
+}
+
+/* LOGO */
+
+.logo {
+    text-align: center;
+    color: white;
+
+    border: 1px solid white;
+    border-radius: 50%;
+
+    width: 115px;
+    height: 115px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-shadow: 1px 2px 4px black;
+    margin-bottom: 20px;
+}
+
+.logo small {
+    font-size: 19px;
+    font-family: Georgia, serif;
+    font-weight: bold;
+}
+
+.logo h1 {
+    font-size: 29px;
+    font-family: Georgia, serif;
+    letter-spacing: -2px;
+}
+
+.logo span {
+    font-size: 30px;
+}
+
+/* PAINEL */
+
+.painel {
+    width: 100%;
+    max-width: 330px;
+
+    background: rgba(190,190,190,.94);
+    border-radius: 23px;
+
+    padding: 15px 22px 18px;
+
+    box-shadow: 0 8px 25px rgba(0,0,0,.2);
+}
+
+/* ABAS */
+
+.abas {
+    display: flex;
+    justify-content: space-around;
+
+    border-bottom: 2px solid #888;
+    margin: -2px -10px 25px;
+}
+
+.aba {
+    width: 50%;
+    text-align: center;
+    padding: 10px 0;
+
+    font-weight: bold;
+    cursor: pointer;
+    position: relative;
+    color: #111;
+}
+
+.aba.ativa::after {
+    content: "";
+    height: 3px;
+    width: 75%;
+
+    position: absolute;
+    bottom: -2px;
+    left: 12%;
+
+    background: #ff4b21;
+    border-radius: 5px;
+}
+
+/* CAMPOS */
+
+.campo {
+    display: flex;
+    align-items: center;
+
+    background: #e9e5e5;
+    border: 1px solid #333;
+    border-radius: 8px;
+
+    height: 30px;
+    margin-bottom: 9px;
+    padding: 0 7px;
+}
+
+.campo .icone {
+    font-size: 20px;
+    width: 34px;
+    color: #111;
+}
+
+.campo input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 14px;
+    color: #333;
+}
+
+.campo input::placeholder {
+    color: #444;
+}
+
+.olho {
+    cursor: pointer;
+    font-size: 19px;
+    padding: 3px;
+}
+
+/* OPÇÕES */
+
+.opcoes {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    font-size: 9px;
+    margin: 5px 0 8px;
+}
+
+.opcoes a,
+.rodape a {
+    color: blue;
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+/* BOTÕES */
+
+.btn {
+    width: 100%;
+    height: 26px;
+
+    background: #ff4b20;
+    color: white;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    border: 1px solid #222;
+    border-radius: 5px;
+
+    cursor: pointer;
+    margin-top: 2px;
+}
+
+.btn:hover {
+    background: #df3510;
+}
+
+/* DIVISOR */
+
+.divisor {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    margin: 15px 0;
+    color: white;
+    font-size: 10px;
+}
+
+.divisor::before,
+.divisor::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: #ddd;
+}
+
+/* GOOGLE */
+
+.google {
+    width: 100%;
+    height: 27px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    background: #eee;
+    border: 1px solid #444;
+    border-radius: 8px;
+
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.google strong {
+    font-size: 23px;
+    color: #4285F4;
+}
+
+/* RODAPÉ */
+
+.rodape {
+    text-align: center;
+    font-size: 9px;
+    margin-top: 12px;
+}
+
+/* CADASTRO */
+
+#formCadastro {
+    display: none;
+}
+
+#formCadastro .campo {
+    margin-bottom: 7px;
+}
+
+#formCadastro .btn {
+    margin-top: 2px;
+}
+
+#formCadastro .divisor {
+    margin: 13px 0;
+}
+
+#formCadastro .google {
+    border: none;
+    background: transparent;
+    font-size: 25px;
+    justify-content: flex-start;
+    padding-left: 7px;
+}
+
+#formCadastro .google strong {
+    font-size: 27px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 400px) {
+    .container {
+        min-height: 100vh;
+        padding: 20px 12px;
+    }
+
+    .painel {
+        max-width: 330px;
+    }
+}
