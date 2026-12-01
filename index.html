@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>S.O.S El Niño - Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+
+        <div class="painel-esquerdo">
+            <div class="imagem-tempestade">
+                <div class="logo">
+                    <span>S.O.S</span>
+                    <h1>El Niño</h1>
+                    <div class="onda"></div>
+                </div>
+
+                <div class="mensagem">
+                    <h2>Bem-vindo</h2>
+                    <p>Entre para continuar</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="painel-direito">
+            <form id="loginForm">
+
+                <h2>Login</h2>
+
+                <div class="campo">
+                    <label for="email">Gmail</label>
+                    <input type="email" id="email"
+                        placeholder="Digite seu Gmail" required>
+                </div>
+
+                <div class="campo">
+                    <label for="senha">Senha</label>
+                    <input type="password" id="senha"
+                        placeholder="Digite sua senha" required>
+                </div>
+
+                <button type="submit" class="btn-login">
+                    Entrar <span>›</span>
+                </button>
+
+                <div class="separador">
+                    <span></span>
+                    <p>Logar com</p>
+                    <span></span>
+                </div>
+
+                <div class="redes-sociais">
+                    <button type="button" class="social google"
+                        onclick="loginSocial('Google')">G</button>
+
+                    <button type="button" class="social facebook"
+                        onclick="loginSocial('Facebook')">f</button>
+
+                    <button type="button" class="social apple"
+                        onclick="loginSocial('Apple')">●</button>
+                </div>
+
+                <div class="cadastro">
+                    <p>Ainda não tem uma conta?</p>
+                    <a href="#" id="cadastroLink">Cadastre-se</a>
+                </div>
+
+            </form>
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
