@@ -4,76 +4,97 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>S.O.S El Niño - Login</title>
+    <title>Cadastro — S.O.S El Niño</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <main class="container">
+<main class="container">
 
-        <div class="painel-esquerdo">
-            <div class="imagem-tempestade">
-                <div class="logo">
-                    <span>S.O.S</span>
-                    <h1>El Niño</h1>
-                    <div class="onda"></div>
-                </div>
+    <section class="painel-esquerdo">
+        <div class="imagem-tempestade">
+            <div class="logo">
+                <span>S.O.S</span>
+                <h1>El Niño</h1>
+                <div class="onda">〰</div>
+            </div>
 
-                <div class="mensagem">
-                    <h2>Bem-vindo</h2>
-                    <p>Entre para continuar</p>
-                </div>
+            <div class="mensagem">
+                <h2>Bem-vindo</h2>
+                <p>Entre para continuar</p>
             </div>
         </div>
+    </section>
 
-        <div class="painel-direito">
-            <form id="loginForm">
+    <section class="painel-direito">
+        <form id="cadastroForm">
 
-                <h2>Login</h2>
+            <h2>Cadastro</h2>
 
-                <div class="campo">
-                    <label for="email">Gmail</label>
-                    <input type="email" id="email"
-                        placeholder="Digite seu Gmail" required>
-                </div>
+            <div class="campo">
+                <label for="nome">Nome completo</label>
+                <input type="text" id="nome"
+                    placeholder=" " required>
+            </div>
 
-                <div class="campo">
-                    <label for="senha">Senha</label>
-                    <input type="password" id="senha"
-                        placeholder="Digite sua senha" required>
-                </div>
+            <div class="campo">
+                <label for="email">Gmail</label>
+                <input type="email" id="email"
+                    placeholder=" " required>
+            </div>
 
-                <button type="submit" class="btn-login">
-                    Entrar <span>›</span>
+            <div class="campo">
+                <label for="senha">Senha</label>
+                <input type="password" id="senha"
+                    placeholder=" " required>
+            </div>
+
+            <div class="campo">
+                <label for="confirmarSenha">Confirmar senha</label>
+                <input type="password" id="confirmarSenha"
+                    placeholder=" " required>
+            </div>
+
+            <button type="submit" class="btn-login">
+                Cadastrar <span>›</span>
+            </button>
+
+            <div class="separador">
+                <span></span>
+                <p>Cadastrar com</p>
+                <span></span>
+            </div>
+
+            <div class="redes-sociais">
+
+                <button type="button" class="social google"
+                    onclick="loginSocial('Google')">
+                    <span class="google-icon">G</span>
                 </button>
 
-                <div class="separador">
-                    <span></span>
-                    <p>Logar com</p>
-                    <span></span>
-                </div>
+                <button type="button" class="social facebook"
+                    onclick="loginSocial('Facebook')">
+                    f
+                </button>
 
-                <div class="redes-sociais">
-                    <button type="button" class="social google"
-                        onclick="loginSocial('Google')">G</button>
+                <button type="button" class="social apple"
+                    onclick="loginSocial('Apple')">
+                    ●
+                </button>
 
-                    <button type="button" class="social facebook"
-                        onclick="loginSocial('Facebook')">f</button>
+            </div>
 
-                    <button type="button" class="social apple"
-                        onclick="loginSocial('Apple')">●</button>
-                </div>
+            <div class="cadastro">
+                <p>Já tem uma conta?</p>
+                <a href="index.html">Entrar</a>
+            </div>
 
-                <div class="cadastro">
-                    <p>Ainda não tem uma conta?</p>
-                    <a href="#" id="cadastroLink">Cadastre-se</a>
-                </div>
+        </form>
+    </section>
 
-            </form>
-        </div>
+</main>
 
-    </main>
+<script src="cadastro.js"></script>
 
-    <script src="script.js"></script>
 </body>
 </html>
